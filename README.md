@@ -1,7 +1,7 @@
 # yoke-electromagnet
 
 ## Resumen
-La técnica física para el estudio de superficies basada en el efecto magneto-óptico de Kerr (*MOKE*) requiere de un electroimán que someta la muestra a un campo magnético uniforme y constante.
+La técnica física para el estudio de superficies basada en el efecto magneto-óptico de Kerr (*MOKE*) requiere de un electroimán que someta la muestra a un campo magnético uniforme.
 
 En este repositorio se desarrolló un algoritmo de optimización de parámetros para el diseño de dicho electroimán. Se tienen en cuenta limitaciones asociadas a la corriente suministrada, la temperatura y potencia disipada del bobinado, el ángulo de incidencia del láser, el material del núcleo y del bobinado, entre otras.
 
